@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">emirage.niallchen&#39;s GitHub Stats, Rank: C+</title>
-        <desc id="descId">Total Stars Earned: 4, Total Commits  : 1595, Total PRs: 2, Total Issues: 1, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 4, Total Commits  : 1596, Total PRs: 2, Total Issues: 1, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 211.31820949387938;
+        stroke-dashoffset: 211.30860176540367;
       }
     }
   
